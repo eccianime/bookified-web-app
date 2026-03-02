@@ -17,6 +17,10 @@ function Page() {
           />
         ))}
       </div>
+      <h1 className='text-5xl text-center font-bold'>
+        https://www.youtube.com/watch?v=NiwawEe92Co
+      </h1>
+      <h1 className='text-5xl text-center font-bold'>36:37</h1>
     </main>
   );
 }
